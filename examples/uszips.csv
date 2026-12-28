@@ -1,0 +1,13 @@
+zip,lat,lng,city,state_id,state_name,county_fips,county_name
+90012,0,0,Demo City 12,XX,Demo State,00000,Demo County
+90003,0,0,Demo City 3,XX,Demo State,00000,Demo County
+90019,0,0,Demo City 19,XX,Demo State,00000,Demo County
+90001,0,0,Demo City 1,XX,Demo State,00000,Demo County
+90005,0,0,Demo City 5,XX,Demo State,00000,Demo County
+90011,0,0,Demo City 11,XX,Demo State,00000,Demo County
+90015,0,0,Demo City 15,XX,Demo State,00000,Demo County
+90021,0,0,Demo City 21,XX,Demo State,00000,Demo County
+90002,0,0,Demo City 2,XX,Demo State,00000,Demo County
+90007,0,0,Demo City 7,XX,Demo State,00000,Demo County
+90018,0,0,Demo City 18,XX,Demo State,00000,Demo County
+90025,0,0,Demo City 25,XX,Demo State,00000,Demo County

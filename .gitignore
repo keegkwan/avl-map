@@ -1,0 +1,8 @@
+/avl-map
+/test_avl
+/uszips.csv
+*.o
+*.exe
+*.dSYM/
+.vscode/
+.DS_Store
